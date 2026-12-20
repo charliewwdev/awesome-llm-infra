@@ -140,6 +140,7 @@ Token accounting, spend tracking and budget enforcement.
 - ⭐ [**llm-budget**](https://github.com/Mattbusel/llm-budget) - Hard USD caps per agent and per fleet, kill switches and automatic model downgrade as budgets run low. `Rust`
 - ⭐ [**llm-cost-dashboard**](https://github.com/Mattbusel/llm-cost-dashboard) - Terminal dashboard for LLM spend from a JSON request log, with 83 priced models and monthly projections. `Rust`
 - ⭐ [**llm-cost**](https://github.com/Mattbusel/llm-cost) - Single-header C++17 offline token counter and cost estimator with a budget guard. `C++`
+- [**ai-panel**](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing. `Go`
 - [**tokencost**](https://github.com/AgentOps-AI/tokencost) - Token counting and price estimates for hundreds of models. `Python`
 - [**litellm**](https://github.com/BerriAI/litellm) - Also tracks spend per key, user and team with budget limits. See [LLM Clients](#llm-clients--sdks). `Python`
 - [**langfuse**](https://github.com/langfuse/langfuse) - Also attributes cost per trace, user and experiment. See [Observability](#observability--tracing). `TypeScript`
